@@ -1,0 +1,4 @@
+1001 John Doe 20 CSE 8.5
+1002 Jane Smith 21 ECE 9.0
+1003 Bob Wilson 19 ME 7.8
+1004 Pritam Kumar 22 CSE 9.20
